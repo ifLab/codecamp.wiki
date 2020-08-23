@@ -3,6 +3,7 @@
 # 关于iflab
 
 ![](https://www.iflab.org/wp-content/uploads/2017/09/cropped-iflab-logo.png)
+
 iflab是一个由大学生组成的，具有开源文化，热爱公益的技术社团。
 
 iflab成员是来自各个大学的本科生、硕士生、博士生。
