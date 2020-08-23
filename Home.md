@@ -4,12 +4,13 @@
 
 ![](https://www.iflab.org/wp-content/uploads/2017/09/cropped-iflab-logo.png)
 
-iflab是一个由大学生组成的，具有开源文化，热爱公益的技术社团。
+iflab是一个由大学生组成的，具有开源文化，热爱公益的技术社区。
 
 iflab成员是来自各个大学的本科生、硕士生、博士生。
 
 # 关于线上编程活动
-这个活动是iflab社团的一个长期项目，iflab和非营利组织Codelab.Club合作进行线上编程活动，并和大学教育学院一起进行在线编程教育研究。
+
+iflab的一个长期项目，iflab和非营利组织Codelab.Club合作进行线上编程活动，并和教育学院的同学一起进行研究改进活动设计。
 
 
 # 活动的元素
@@ -166,3 +167,25 @@ MacOS [下载](https://iflab.oss-cn-hongkong.aliyuncs.com/googlechrome.dmg)
 一些示例规范可以包括：
 * 将所有课程公告发布。
 * 发布“常见问题解答”页面，将定期更新有关的问题。在提出问题之前，请仔细检查该板。
+
+# 儿童教育资源
+
+教育的目的，艾尔弗雷德•诺思•怀特海 Alfred North Whitehead，http://t.cn/Rcb1eTr
+爱弥尔，让-雅克·卢梭 Jean-Jacques Rousseau，http://t.cn/RqWNyhB
+教育漫话，约翰·洛克 John Locke，http://t.cn/Rf7YUKa
+童年的秘密，玛利亚·蒙台梭利 Maria Montessori，http://t.cn/Rcj6qZT
+儿童的人格教育，阿尔弗雷德·阿德勒 Alfred Adler， http://t.cn/RoKjVc9
+伯克毕生发展心理学：从0岁到青少年，Laura E. Berk，http://t.cn/Rqmtslp
+
+加州大学圣地亚哥分校 ， 学会如何学习：帮助你掌握复杂学科的强大智力工具 http://t.cn/RtinNJR
+可汗学院 ， 萨尔曼·可汗SalmanKhan http://t.cn/RHJIS7B
+人工智能时代的学与教创新 ，麻省理工学院  http://t.cn/A6wPRNeC
+Elements of AI ，赫尔辛基大学 http://t.cn/R3NGVPY
+AI for Everyone，Andrew Ng http://t.cn/EADQbUU
+Scratch  ，麻省理工学院媒体实验室 http://t.cn/Rznh6tJ
+Code.org http://t.cn/A6Af9l31
+家庭媒体计划Family Media Plan http://t.cn/RVWxhgJ  孩子如何正确使用媒体
+联合国儿童基金会《儿童早期发展科学培训资源包》http://t.cn/AiBJRsS2
+斯坦福大学家庭数学 http://t.cn/A6AlNa58
+Wolfram基金会计算思维 http://t.cn/A6LfO7pR
+CommonSenseMedia http://t.cn/A6AlQEsp  K-12数字公民课程
