@@ -28,7 +28,7 @@ iflab成员是来自各个大学的本科生、硕士生、博士生。
 
 本活动使用的内容。由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程 [http://scratched.gse.harvard.edu/guide/](http://scratched.gse.harvard.edu/guide/)，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。
 
-请在 [这里](https://share.weiyun.com/OjmWkaTp) 下载Codelab.Club翻译的中文课程内容。访问密码请向导师索取。
+请在 [这里](https://share.weiyun.com/OjmWkaTp) 下载Codelab.Club整理的中文课程内容。访问密码请向导师索取。
 
 # Codelab.Club的信息
 <img src="https://iflab.oss-cn-hongkong.aliyuncs.com/codelab.png" width=100 height=100>
@@ -77,7 +77,7 @@ MacOS [下载](https://iflab.oss-cn-hongkong.aliyuncs.com/googlechrome.dmg)
 
 学生做简短的个人简介，回答同学问题。分享他们有重要意义的事物。让学生准备好教给同学1分钟的技能或迷你课程。
 
-将学生分组，并鼓励他们在上课之前互相了解。
+将学生分组，并鼓励他们在上课之前互相了解。分配结对的两个学生的时候，尽量找年龄相近、水平相近，遵循公平性的原则。
 
 介绍社区规范。要求学生分享自己对规范的看法，提交建议。
 
