@@ -47,6 +47,17 @@ CodeLab喜欢约翰·杜威提倡的:education as life.
 
 请在[这里](https://zhumu.com/download)下载和安装。
 
+# 浏览器
+
+推荐使用Chrome来进行活动。
+Windows 10/8.1/8/7 64 位 [下载](https://iflab.oss-cn-hongkong.aliyuncs.com/ChromeSetup-win64.exe)
+
+Windows 10/8.1/8/7 32 位 [下载](https://iflab.oss-cn-hongkong.aliyuncs.com/ChromeSetup-win32.exe)
+
+Windows XP [下载](https://iflab.oss-cn-hongkong.aliyuncs.com/ChromeSetup-winxp.exe)
+
+MacOS [下载](https://iflab.oss-cn-hongkong.aliyuncs.com/googlechrome.dmg)
+
 # 编程平台
 
 我们使用CodeLab提供的Scratch社区 [https://scratch.codelab.club/](https://scratch.codelab.club/) 来进行编程活动。
