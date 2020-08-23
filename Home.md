@@ -15,6 +15,14 @@ iflab是一个由大学生组成的，具有开源文化，热爱公益的技术
 平台：通过视频会议软件进行，目前使用瞩目
 研究：教育学院的同学将在视频会议里进行观察
 
+# 哈佛大学创意计算课程 Harvard Creative Computing Curriculum
+本活动使用的内容。由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。
+[http://scratched.gse.harvard.edu/guide/](http://scratched.gse.harvard.edu/guide/)
+请在 [这里](https://share.weiyun.com/OjmWkaTp) 下载Codelab.Club翻译的中文课程内容。访问密码请向导师索取。
+
+# 视频会议软件
+我们使用瞩目来进行在线教学。请在[这里](https://zhumu.com/download)下载和安装。
+
 # 活动流程
 
 1. 建立学习空间
@@ -41,9 +49,7 @@ iflab是一个由大学生组成的，具有开源文化，热爱公益的技术
 
 5. 最后一次课程内容做总结。做活动后能力测评。
 
-# 哈佛大学创意计算课程 Harvard Creative Computing Curriculum
-本活动使用的内容。由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。
-[http://scratched.gse.harvard.edu/guide/](http://scratched.gse.harvard.edu/guide/)
+
 
 # 斯坦福大学在线教学指南 Stanford Teaching Commons Online Teaching Quickstart Guide
 [https://teachingcommons.stanford.edu/explore-teaching-guides/getting-started/online-teaching-quickstart-guide](https://teachingcommons.stanford.edu/explore-teaching-guides/getting-started/online-teaching-quickstart-guide)
