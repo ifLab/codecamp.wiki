@@ -31,7 +31,7 @@ iflab成员是来自各个大学的本科生、硕士生、博士生。
 请在 [这里](https://share.weiyun.com/OjmWkaTp) 下载Codelab.Club翻译的中文课程内容。访问密码请向导师索取。
 
 # Codelab.Club的信息
-![](https://iflab.oss-cn-hongkong.aliyuncs.com/codelab.png =100x100)
+<img src="https://iflab.oss-cn-hongkong.aliyuncs.com/codelab.png" width=100 height=100>
 
 [https://www.codelab.club/](https://www.codelab.club/)
 
@@ -95,6 +95,7 @@ CodeLab喜欢约翰·杜威提倡的:education as life.
 # 斯坦福大学在线教学指南 Stanford Teaching Commons Online Teaching Quickstart Guide
 
 <img src="https://iflab.oss-cn-hongkong.aliyuncs.com/stanford-tc.png" width="450" height="110">
+
 [https://teachingcommons.stanford.edu/explore-teaching-guides/getting-started/online-teaching-quickstart-guide](https://teachingcommons.stanford.edu/explore-teaching-guides/getting-started/online-teaching-quickstart-guide)
 * 从最小做起 ：它可以帮助您专注于重要的事情，并且仅在需要时才寻找更复杂的技术。
 * 同步异步：设计“实时”教授的活动以及为学生设计以自己的步调完成的活动。
