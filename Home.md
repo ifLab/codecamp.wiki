@@ -27,6 +27,8 @@ iflab是一个由大学生组成的，具有开源文化，热爱公益的技术
 
 # Codelab.Club的信息
 
+![](https://www.codelab.club/img/logo.png)
+
 [https://www.codelab.club/](https://www.codelab.club/)
 
 CodeLab是一个非营利组织。致力于传递编程的乐趣，帮助人们成为数字时代的创作者。
