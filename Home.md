@@ -22,7 +22,8 @@ iflab成员是来自各个大学的本科生、硕士生、博士生。
 * 平台：通过视频会议软件进行，目前使用瞩目
 * 研究：教育学院的同学将在视频会议里进行观察
 
-# 哈佛大学创意计算课程 Harvard Creative Computing Curriculum
+# 哈佛大学创意计算课程 
+# Harvard Creative Computing Curriculum
 
 ![](http://scratched.gse.harvard.edu/guide/images/published/ccc-banner-4.png)
 
