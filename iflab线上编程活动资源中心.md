@@ -200,6 +200,8 @@ AI for Everyone，Andrew Ng http://t.cn/EADQbUU
 
 Scratch  ，麻省理工学院媒体实验室 http://t.cn/Rznh6tJ
 
+Raspberrypi Projects， 树莓派的Scratch项目  [https://projects.raspberrypi.org/en/](https://projects.raspberrypi.org/en/)
+
 Code.org http://t.cn/A6Af9l31
 
 家庭媒体计划Family Media Plan http://t.cn/RVWxhgJ  孩子如何正确使用媒体
