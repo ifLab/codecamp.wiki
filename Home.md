@@ -27,7 +27,7 @@ iflab的一个长期项目，iflab和非营利组织Codelab.Club合作进行线�
 
 ![](http://scratched.gse.harvard.edu/guide/images/published/ccc-banner-4.png)
 
-本活动使用的内容。由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程 [http://scratched.gse.harvard.edu/guide/](http://scratched.gse.harvard.edu/guide/)，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。
+本活动使用的内容。由哈佛大学教育研究生院的创意计算实验室设计的创意计算课程 [http://scratched.gse.harvard.edu/guide/](http://scratched.gse.harvard.edu/guide/)，汇集了一些想法，策略和活动，以介绍使用Scratch进行创意计算的入门经验。课程内容借鉴了以前版本的创意计算课程（2011年发布）和创意计算在线研讨会（2013年举办）。
 
 请在 [这里](https://share.weiyun.com/OjmWkaTp) 下载Codelab.Club整理的中文课程内容。访问密码请向导师索取。
 
